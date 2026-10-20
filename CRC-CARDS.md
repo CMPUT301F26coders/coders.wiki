@@ -72,7 +72,7 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store core data, name, price rules, cancellation policy, description, location, maximum occupancy and tags | CampsiteOwner |
+| Store core data, name, price, rules, cancellation policy, description, location, maximum occupancy and tags | CampsiteOwner |
 | Maintain schedule of already booked and available dates | Geolocation |
 | Calculate a rating based on entrant ratings | Images |
 | Store image or images uploaded by user into Images | Summary |
@@ -100,7 +100,7 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Create and manages campsite lotteries | Campsite |
+| Create and manage campsite lotteries | Campsite |
 | Automatically draw winners after registration closes | Lottery |
 | Update lottery information | CampsiteOwner |
 | | WaitingList |
@@ -110,8 +110,8 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store reservation details (entrant, campsite, dates, status) | Entrant |
-| Determines available reservation dates for campsite | Campsite |
-| Create and confirms reservations | CampsiteOwner |
+| Determine available reservation dates for campsite | Campsite |
+| Create and confirm reservations | CampsiteOwner |
 | Allow entrants to cancel reservations | Lottery |
 | Allow campsite owners to reject reservations | Notification |
 | Track active, past, and cancelled reservations | |
@@ -148,7 +148,7 @@
 | --- | --- |
 | Hold a list of entrants who have shown interest in a particular lottery.  | Entrant |
 | Enforce capacity of the list, refuses to add individuals if at capacity. | Campsite |
-| Add and removes users when they join/leave.  | CampsiteOwner |
+| Add and remove users when they join/leave.  | CampsiteOwner |
 | Provide entrants from its list to be chosen for the lottery draw | LotteryManager |
 | Associated with a particular lottery | Lottery |
 
