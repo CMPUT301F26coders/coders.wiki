@@ -98,3 +98,49 @@
 
 
 
+### Class: LotteryManager
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Creates and manages campsite lotteries | Campsite |
+| Stores the number of winners | Campsite Owner |
+| Stores registration and booking periods | Waiting List |
+| Automatically draws winners after registration closes | Lottery |
+| Updates lottery information | |
+
+### Class: Reservation
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores reservation details (entrant, campsite, dates, status) | Entrant |
+| Shows available reservation dates to lottery winners | Campsite |
+| Creates and confirms reservations | Campsite Owner |
+| Allows entrants to cancel reservations | Lottery |
+| Allows campsite owners to reject reservations | Notification |
+| Tracks active, past, and cancelled reservations | |
+| Generates reservation and cancellation information for CSV downloads | |
+| Records confirmation of campsite rules and policies | |
+
+### Class: Notification
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Sends lottery winner and loser notifications | Entrant |
+| Sends reservation confirmation notifications | Profile |
+| Sends reservation cancellation notifications | Campsite Owner |
+| Sends notifications from campsite owners to entrants | Administrator |
+| Stores notification history and logs | Lottery |
+| Checks whether entrants have opted out of notifications | LotteryManager |
+| Stores messages sent between campsite owners and entrants | Reservation |
+| | Waiting List |
+
+### Class: Lottery
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores lottery results | LotteryManager |
+| Identifies winning and losing entrants | Entrant |
+| Provides winning and losing results to the Notification class | Notification |
+| Allows winners to proceed to campsite reservations | Reservation |
+
+
