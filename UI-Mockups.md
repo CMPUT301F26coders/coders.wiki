@@ -1,49 +1,49 @@
-### Screens:
-<img width="393" height="852" alt="iPhone 16 - 55" src="https://github.com/user-attachments/assets/ac7061f6-ccf1-4724-ac8d-de440df3d1af" />
-<img width="393" height="852" alt="iPhone 16 - 54" src="https://github.com/user-attachments/assets/4150ae1b-df21-46e5-ac62-37a71bf9ca4c" />
-<img width="393" height="852" alt="iPhone 16 - 46" src="https://github.com/user-attachments/assets/e2149cb7-a0d4-4590-bdbd-845312c24826" />
-<img width="393" height="852" alt="iPhone 16 - 45" src="https://github.com/user-attachments/assets/ea7d583c-959b-4741-bbb1-9471951e9ee2" />
-<img width="393" height="852" alt="iPhone 16 - 42" src="https://github.com/user-attachments/assets/93c6dbd1-d4bb-41c5-82e1-6baffa82e94d" />
-<img width="393" height="852" alt="iPhone 16 - 41" src="https://github.com/user-attachments/assets/211e3fe1-d856-425d-ad2d-696f4f221573" />
-<img width="393" height="852" alt="iPhone 16 - 48" src="https://github.com/user-attachments/assets/d8753086-0374-4f77-b386-83a7b397f86c" />
-<img width="393" height="852" alt="iPhone 16 - 38" src="https://github.com/user-attachments/assets/603a6be0-5c81-48e1-9f4d-3776e5148cbe" />
-<img width="393" height="852" alt="iPhone 16 - 33" src="https://github.com/user-attachments/assets/7127dc46-78e8-45c3-b7a4-84f30b2f2463" />
-<img width="393" height="852" alt="iPhone 16 - 60" src="https://github.com/user-attachments/assets/589936b9-9fa6-48b0-a02e-6f858d7568f8" />
-<img width="393" height="852" alt="iPhone 16 - 59" src="https://github.com/user-attachments/assets/175b3061-c1d8-4435-bb39-aec277814424" />
-<img width="393" height="852" alt="iPhone 16 - 32" src="https://github.com/user-attachments/assets/8ff47dbb-1126-48fd-bdbf-80fb8391bcf3" />
-<img width="393" height="852" alt="iPhone 16 - 27" src="https://github.com/user-attachments/assets/448fe0c5-e8a8-4f00-b7a3-c6d61073488b" />
-<img width="393" height="852" alt="iPhone 16 - 47" src="https://github.com/user-attachments/assets/f251d1de-a361-42ac-bae3-11a279b19e0b" />
-<img width="393" height="852" alt="iPhone 16 - 44" src="https://github.com/user-attachments/assets/4963b536-b8ca-48ee-94f4-6655509588f1" />
-<img width="393" height="852" alt="iPhone 16 - 29" src="https://github.com/user-attachments/assets/0ca5fcae-31ce-4d1f-b0bc-7be047a054c1" />
-<img width="393" height="754" alt="iPhone 16 - 37" src="https://github.com/user-attachments/assets/14f772c1-63df-4217-ba6e-1222f4d888bd" />
-<img width="393" height="754" alt="iPhone 16 - 31" src="https://github.com/user-attachments/assets/233429bd-63dd-4bb9-8f1c-fdbd66e069a9" />
-<img width="393" height="852" alt="iPhone 16 - 61" src="https://github.com/user-attachments/assets/21a3042a-fc50-41dd-b6eb-7438a4f337c7" />
-<img width="393" height="852" alt="iPhone 16 - 62" src="https://github.com/user-attachments/assets/73d58cac-f702-42c6-9c2c-180a9b63a3f9" />
-<img width="393" height="852" alt="iPhone 16 - 43" src="https://github.com/user-attachments/assets/603b9074-c550-4ba1-a365-ed01c918673d" />
-<img width="393" height="852" alt="iPhone 16 - 40" src="https://github.com/user-attachments/assets/56116322-8f37-4099-b36e-51d62235e44d" />
-<img width="393" height="852" alt="iPhone 16 - 57" src="https://github.com/user-attachments/assets/c0a95150-8662-422a-9108-c49ac7eb973e" />
-<img width="393" height="852" alt="iPhone 16 - 58" src="https://github.com/user-attachments/assets/5f633308-cf75-4aec-9240-cd50fbddb024" />
-<img width="393" height="852" alt="iPhone 16 - 24" src="https://github.com/user-attachments/assets/b0c8d86f-2d3e-4275-bbf0-a49efd283385" />
-<img width="393" height="852" alt="iPhone 16 - 52" src="https://github.com/user-attachments/assets/32780b77-79d0-4a1a-a322-a879e6f97132" />
-<img width="393" height="852" alt="iPhone 16 - 30" src="https://github.com/user-attachments/assets/0516d80e-54d4-4f23-914d-566bbbc7ffd8" />
-<img width="393" height="852" alt="iPhone 16 - 22" src="https://github.com/user-attachments/assets/eb174db8-23a5-46e6-ba98-6392e1b6472d" />
-<img width="393" height="852" alt="iPhone 16 - 51" src="https://github.com/user-attachments/assets/2efbb8c2-de91-4c3c-988c-df1b9f2b1739" />
-<img width="393" height="852" alt="iPhone 16 - 21" src="https://github.com/user-attachments/assets/d8a55da4-8b8d-499d-b4af-e59a34efbdbf" />
-<img width="393" height="852" alt="iPhone 16 - 19" src="https://github.com/user-attachments/assets/19f82b60-bdd2-4bd1-a4a2-42476bb5feb9" />
-<img width="393" height="852" alt="iPhone 16 - 12" src="https://github.com/user-attachments/assets/93b8d807-2570-46bf-9386-b583dedf3273" />
-<img width="393" height="852" alt="iPhone 16 - 49" src="https://github.com/user-attachments/assets/7f42c47e-568f-455a-be16-d8d48b1f6623" />
-<img width="393" height="852" alt="iPhone 16 - 56" src="https://github.com/user-attachments/assets/6a827ab1-edb5-47b2-a4d6-5192c716653b" />
-<img width="393" height="852" alt="iPhone 16 - 13" src="https://github.com/user-attachments/assets/0f481044-145b-41cd-81fe-fa35680a656a" />
-<img width="393" height="852" alt="iPhone 16 - 11" src="https://github.com/user-attachments/assets/6a32afa1-588e-4828-ad54-324e2e062732" />
-<img width="393" height="753" alt="iPhone 16 - 8" src="https://github.com/user-attachments/assets/0db14d26-1947-45b3-91b5-654f60816a0e" />
-<img width="393" height="753" alt="iPhone 16 - 9" src="https://github.com/user-attachments/assets/494dfc56-fd58-43c8-ba88-5305c94784f8" />
-<img width="393" height="741" alt="iPhone 16 - 36" src="https://github.com/user-attachments/assets/5a9d3f91-6728-4998-994c-279afac41caf" />
-<img width="393" height="741" alt="iPhone 16 - 34" src="https://github.com/user-attachments/assets/4fb73ee7-bc50-4cfc-9b7d-a7f7e37744db" />
-<img width="393" height="741" alt="iPhone 16 - 20" src="https://github.com/user-attachments/assets/00f757aa-8a37-47a4-bc77-b8e9b2a97eef" />
-<img width="393" height="852" alt="iPhone 16 - 4" src="https://github.com/user-attachments/assets/c55be071-dd25-414f-80ad-c1ad9cc86c33" />
-<img width="393" height="852" alt="iPhone 16 - 16" src="https://github.com/user-attachments/assets/188c7601-4cc5-431f-959e-06cd0c3900df" />
-<img width="393" height="852" alt="iPhone 16 - 3" src="https://github.com/user-attachments/assets/4fc0c327-984c-4ce5-8ce1-ff81a657cd56" />
+### Screens
+<img width="393" height="852" alt="iPhone 16 - 55" src="https://github.com/user-attachments/assets/584425ab-ab2f-4657-87af-439040a8859c" />
+<img width="393" height="852" alt="iPhone 16 - 54" src="https://github.com/user-attachments/assets/68d7b3f4-66de-446d-b553-dd332c1e8caf" />
+<img width="393" height="852" alt="iPhone 16 - 46" src="https://github.com/user-attachments/assets/bb340d8b-b4ed-4818-a070-41267fd036ef" />
+<img width="393" height="852" alt="iPhone 16 - 45" src="https://github.com/user-attachments/assets/6693172a-6056-47d9-81da-93a1f295bf87" />
+<img width="393" height="852" alt="iPhone 16 - 42" src="https://github.com/user-attachments/assets/2511747b-55af-42a2-a6dd-76ea2fb7f4ae" />
+<img width="393" height="852" alt="iPhone 16 - 41" src="https://github.com/user-attachments/assets/1a1d21a3-af61-48fe-a834-0442b826f286" />
+<img width="393" height="852" alt="iPhone 16 - 48" src="https://github.com/user-attachments/assets/edda5ea1-f254-4f91-a15a-6c5a5869f397" />
+<img width="393" height="852" alt="iPhone 16 - 38" src="https://github.com/user-attachments/assets/fb78c9b3-6a15-4db2-830e-04236e3d81a1" />
+<img width="393" height="852" alt="iPhone 16 - 33" src="https://github.com/user-attachments/assets/24bb7176-d669-471b-a627-411d19d3b179" />
+<img width="393" height="852" alt="iPhone 16 - 60" src="https://github.com/user-attachments/assets/e9dd1f8a-16b2-4b97-9c8e-2185f89a94b2" />
+<img width="393" height="852" alt="iPhone 16 - 59" src="https://github.com/user-attachments/assets/072723a9-aab2-4fdd-a332-073c32723bf2" />
+<img width="393" height="852" alt="iPhone 16 - 32" src="https://github.com/user-attachments/assets/af50a916-f420-4061-8c5b-1edea87b4fad" />
+<img width="393" height="852" alt="iPhone 16 - 27" src="https://github.com/user-attachments/assets/a88e0706-9b27-40d4-b77e-53049621edeb" />
+<img width="393" height="852" alt="iPhone 16 - 47" src="https://github.com/user-attachments/assets/217c9d92-94a8-4bc3-be77-b56e2dc9f0c0" />
+<img width="393" height="852" alt="iPhone 16 - 44" src="https://github.com/user-attachments/assets/8527bb5c-b20c-40f6-92e2-cc0cdbc3198e" />
+<img width="393" height="852" alt="iPhone 16 - 29" src="https://github.com/user-attachments/assets/2f6807ae-da3d-432c-acf5-8e6a44cedead" />
+<img width="393" height="754" alt="iPhone 16 - 37" src="https://github.com/user-attachments/assets/f541c72c-d6a8-44b2-b4f2-504bada860f4" />
+<img width="393" height="754" alt="iPhone 16 - 31" src="https://github.com/user-attachments/assets/1d873f20-825e-42a6-9460-46f7680948d9" />
+<img width="393" height="852" alt="iPhone 16 - 61" src="https://github.com/user-attachments/assets/1bfb3b0f-890e-4e9b-8e5b-9e623cab4ffb" />
+<img width="393" height="852" alt="iPhone 16 - 62" src="https://github.com/user-attachments/assets/8cfb8b61-9b10-4970-b9f8-30dbdbd33cea" />
+<img width="393" height="852" alt="iPhone 16 - 43" src="https://github.com/user-attachments/assets/acc8a674-8dde-453e-8a77-38ae42d5e483" />
+<img width="393" height="852" alt="iPhone 16 - 40" src="https://github.com/user-attachments/assets/6915c13c-1113-49b5-8c2b-6670f211a501" />
+<img width="393" height="852" alt="iPhone 16 - 57" src="https://github.com/user-attachments/assets/350de42d-f5ac-4a3c-b2bb-ceb9249e5fa5" />
+<img width="393" height="852" alt="iPhone 16 - 58" src="https://github.com/user-attachments/assets/5a85072c-e54a-47d4-a54e-3166949e681b" />
+<img width="393" height="852" alt="iPhone 16 - 24" src="https://github.com/user-attachments/assets/78811ca9-d7c4-4d3f-900b-87b0415ceae3" />
+<img width="393" height="852" alt="iPhone 16 - 30" src="https://github.com/user-attachments/assets/2c27c66f-496f-4fcf-85f0-c9fcedb74828" />
+<img width="393" height="852" alt="iPhone 16 - 22" src="https://github.com/user-attachments/assets/755ad8c3-2697-4430-aee3-9d6b6c2367fd" />
+<img width="393" height="852" alt="iPhone 16 - 51" src="https://github.com/user-attachments/assets/63f85eed-e8b2-47f5-9fa2-e548dde4e814" />
+<img width="393" height="852" alt="iPhone 16 - 21" src="https://github.com/user-attachments/assets/c7b927c8-9f34-430d-ae43-4343ec6de86d" />
+<img width="393" height="852" alt="iPhone 16 - 19" src="https://github.com/user-attachments/assets/5a6a6777-2daa-4afb-bcc2-1e9311bd9c03" />
+<img width="393" height="852" alt="iPhone 16 - 12" src="https://github.com/user-attachments/assets/9bc752c4-949c-4292-b823-7d0782a6f550" />
+<img width="393" height="852" alt="iPhone 16 - 49" src="https://github.com/user-attachments/assets/3151f5cb-7306-4b5d-8efb-b285262da0e6" />
+<img width="393" height="852" alt="iPhone 16 - 56" src="https://github.com/user-attachments/assets/10f2fb29-7f38-497f-9ce7-7e20eaea76c5" />
+<img width="393" height="852" alt="iPhone 16 - 13" src="https://github.com/user-attachments/assets/2f0114e5-9f8f-43bb-a886-538ee2fd5c0b" />
+<img width="393" height="852" alt="iPhone 16 - 11" src="https://github.com/user-attachments/assets/d3411652-bcc2-4380-b8bb-0999d646b7a5" />
+<img width="393" height="753" alt="iPhone 16 - 8" src="https://github.com/user-attachments/assets/818f5be6-d709-4965-bf71-bd4ecb1b3753" />
+<img width="393" height="753" alt="iPhone 16 - 9" src="https://github.com/user-attachments/assets/6f8ee66b-2df2-45af-8550-16bea22dc0fe" />
+<img width="393" height="741" alt="iPhone 16 - 36" src="https://github.com/user-attachments/assets/97f81df2-0f8a-481b-9760-cb6a770acec5" />
+<img width="393" height="741" alt="iPhone 16 - 34" src="https://github.com/user-attachments/assets/0ae0ef21-8ecd-4693-acf3-1796fda26518" />
+<img width="393" height="741" alt="iPhone 16 - 20" src="https://github.com/user-attachments/assets/b1882e44-d5b4-40eb-93f0-0929f4fabb30" />
+<img width="393" height="852" alt="iPhone 16 - 4" src="https://github.com/user-attachments/assets/b191b8b3-5994-4e41-9c7e-835daaec62be" />
+<img width="393" height="852" alt="iPhone 16 - 16" src="https://github.com/user-attachments/assets/0b042fe3-39e2-445b-b139-62db2f40b0b1" />
+<img width="393" height="852" alt="iPhone 16 - 3" src="https://github.com/user-attachments/assets/a511e26c-b9de-4c06-8b3a-46676dda6be9" />
+<img width="393" height="852" alt="iPhone 16 - 18" src="https://github.com/user-attachments/assets/988bc728-5e27-4e1f-b5ff-3b90ae49ec3d" />
 
-### Storyboard:
+### Storyboard
 
-[![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/cd6d8669-139d-4472-b649-190d403014a3)](https://github.com/user-attachments/assets/cd6d8669-139d-4472-b649-190d403014a3)
+[![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/aec8daf7-d817-431c-a74c-296a4001a600)](https://github.com/user-attachments/assets/aec8daf7-d817-431c-a74c-296a4001a600)
