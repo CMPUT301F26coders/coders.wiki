@@ -36,6 +36,7 @@
 | Send messages | Reservation |
 | Send notifications to waitlisted entrants | Notification |
 | View sent notification history | MessageManager |
+|  | LotteryManager |
 
 ### Class: Administrator
 
@@ -75,7 +76,7 @@
 | Maintain schedule of already booked and available dates | Geolocation |
 | Calculate a rating based on entrant ratings | Images |
 | Store image or images uploaded by user into Images | Summary |
-|  | QR code |
+|  | QRCode |
 |  | Entrant |
 |  | Rating |
 |  | Reservation |
@@ -102,7 +103,7 @@
 | Create and manages campsite lotteries | Campsite |
 | Automatically draw winners after registration closes | Lottery |
 | Update lottery information | CampsiteOwner |
-| | Waiting List |
+| | WaitingList |
 
 ### Class: Reservation
 
