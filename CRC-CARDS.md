@@ -36,6 +36,7 @@
 | Send messages | Reservation |
 | Send notifications to waitlisted entrants | Notification |
 | Hold sent notification history | MessageManager |
+
 ### Class: Administrator
 
 | Responsibilities | Collaborators |
@@ -54,8 +55,6 @@
 | Represent the unique QR code that links to the required details | Campsite |
 |  | QR Code Manager |
 
-
-
 ### Class: QR code manager
 
 | Responsibilities | Collaborators |
@@ -68,7 +67,6 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store name, location, maximum occupancy and rating for any campsite | Campsite |
-
 
 ### Class: Campsite
 
@@ -91,14 +89,12 @@
 | Store the location the photo is used | Campsite |
 |  | Administrator |
 
-
 ### Class: Geolocation
 
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store coordinates | Campsite |
 | Provide data to map interfaces | Entrant |
-
 
 ### Class: LotteryManager
 
@@ -114,7 +110,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store reservation details (entrant, campsite, dates, status) | Entrant |
-| Show available reservation dates to lottery winners | Campsite |
+| Determines available reservation dates for campsite | Campsite |
 | Create and confirms reservations | Campsite Owner |
 | Allow entrants to cancel reservations | Lottery |
 | Allow campsite owners to reject reservations | Notification |
