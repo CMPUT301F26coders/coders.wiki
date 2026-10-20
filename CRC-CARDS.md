@@ -3,6 +3,7 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store personal information (name, email, phone number) and preferences.  | Entrant |
+| Stores profile image given by user into Images | Images |
 | Manage authentication via unique device identification. | Campsite Owner |
 | Allow the user to delete their account data.  | Administrator |
 
@@ -18,8 +19,8 @@
 | Receive notifications | Reservation |
 | Able to give campsites ratings | QR code manager |
 | Receive messages | Notification |
-|  | Review |
-|  | Message |
+|  | Rating |
+|  | MessageManager |
 
 
 
@@ -32,19 +33,18 @@
 | View reservations and waitlists | Lottery |
 | Reject reservations | Waiting list |
 | Send messages | Reservation |
-|  | Images |
-|  | Message |
-
-
+| Send notifications to waitlisted entrants | Notification |
+| Hold sent notification history | MessageManager |
 ### Class: Administrator
 
 | Responsibilities | Collaborators |
 | --- | --- |
 | Browse all users, campsites, and images | Profile |
 | Remove profiles, campsites, owners, or images | Campsite |
-| Review logs of notifications and messages | Image |
+| Review logs of notifications and messages | Images |
 |  | Notification |
 |  | Message |
+|  | MessageManager |
 
 ### Class: QR Code
 
@@ -76,7 +76,7 @@
 | Store core data, name, price rules, cancellation policy | Campsite owner |
 | Maintains schedule of already booked and available dates | Geolocation |
 | Calculates a rating based on entrant ratings | Images |
-|  | Summary |
+| Stores image or images uploaded by user into Images | Summary |
 |  | QR code |
 |  | Entrant |
 
@@ -84,8 +84,8 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store the URL for uploaded photos (store the image data) | Profile |
-|  | Campsite |
+| Store URLs and metadata for uploaded photos | Profile |
+| Stores the location the photo is used | Campsite |
 |  | Administrator |
 
 
@@ -103,10 +103,10 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Creates and manages campsite lotteries | Campsite |
-| Stores the number of winners | Campsite Owner |
-| Stores registration and booking periods | Waiting List |
 | Automatically draws winners after registration closes | Lottery |
 | Updates lottery information | |
+| | Campsite Owner |
+| | Waiting List |
 
 ### Class: Reservation
 
@@ -131,16 +131,47 @@
 | Sends notifications from campsite owners to entrants | Administrator |
 | Stores notification history and logs | Lottery |
 | Checks whether entrants have opted out of notifications | LotteryManager |
-| Stores messages sent between campsite owners and entrants | Reservation |
+| | Reservation |
 | | Waiting List |
 
 ### Class: Lottery
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores lottery results | LotteryManager |
+| Stores lottery results, the related campsite, the registration and booking periods, and waitlist capacity | LotteryManager |
 | Identifies winning and losing entrants | Entrant |
 | Provides winning and losing results to the Notification class | Notification |
 | Allows winners to proceed to campsite reservations | Reservation |
+| | Campsite |
+| | WaitingList |
+
+### Class: WaitingList
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Holds a list of entrants who have shown interest in a particular campsite.  | Entrant |
+| Enforces capacity of the list, refuses to add individuals if at capacity. | Campsite |
+| Adds and removes users when they join/leave.  | Campsite Owner |
+| Provides entrants from its list to be chosen for the lottery draw | Lottery Manager |
+
+### Class: Message
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores sender, recipient, timestamp and reservation it relates to | Campsite Owner |
+| Stores message content | |
+| | Entrant |
+
+### Class: MessageManager
+| Responsibilities | Collaborators |
+| --- | --- |
+| Sends messages between campsite owners and entrants | Campsite Owner |
+| Stores logs of all messages from conversations | Entrant |
+| | Message |
+
+### Class: Rating
+| Responsibilities | Collaborators |
+| --- | --- |
+| Stores reviewer (entrant), campsite the rating was for, and a numerical value representing the rating given | Campsite |
+| | Entrant |
 
 
