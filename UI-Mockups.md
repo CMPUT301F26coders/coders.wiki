@@ -51,3 +51,6 @@ Link to our Figma board:
 https://www.figma.com/design/WZBxS6nJd238mpOZyTRlwS/CMPUT-301?node-id=0-1&t=m8GEpXXO7BNbrbM3-1
 
 [![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/aec8daf7-d817-431c-a74c-296a4001a600)](https://github.com/user-attachments/assets/aec8daf7-d817-431c-a74c-296a4001a600)
+
+### UML Diagram
+[![CMPUT 301 UML](https://github.com/user-attachments/assets/83880777-61b3-4747-a073-e247136e9f23)](https://github.com/user-attachments/assets/83880777-61b3-4747-a073-e247136e9f23)
