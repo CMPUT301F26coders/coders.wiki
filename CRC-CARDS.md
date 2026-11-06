@@ -1,4 +1,4 @@
-# CODERS — Proposed Final Design CRC Cards
+# CODERS — Final Design CRC Cards
 
 ### Class: Profile
 (interface)
@@ -59,12 +59,11 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store name, description, location, capacity, map location, tags, rating, QR code, and ID | |
+| Store name, description, location, capacity, map location, tags, rating, QR code, and ID | Notification  |
 | Store the campsite's owner | CampOwner |
 | Store images associated with the campsite | Image |
 | Store a list of waitlists, reservations, and notifications related to the campsite | Waitlist |
 | | Reservation |
-| | Notification |
 
 ### Class: CampsiteRepo
 
@@ -126,8 +125,8 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 | Identify the owner and entrant participating in the conversation | CampOwner |
-| | Entrant |
 | Store the conversation ID and message history | Message |
+|  | Entrant |
 
 ### Class: ConversationRepo
 
@@ -137,8 +136,6 @@
 | Keep the local conversation collection synchronized with Firestore | |
 
 ---
-
-## Planned Classes — Not Yet Represented in the UML
 
 ### Class: QRCodeManager
 
