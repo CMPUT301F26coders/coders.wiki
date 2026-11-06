@@ -172,6 +172,13 @@ These CRC cards describe the model and repository classes in the current Kotlin 
 | --- | --- |
 | Store the current session's owner-role flag as observable Compose state | |
 
+### Class: MessageSummary
+| Responsibilities | Collaborators |
+| --- | --- |
+| Store the campsite name and other participant's name for a conversation preview | |
+| Store the latest message and its date | |
+| Store the conversation ID for navigation to the full conversation | |
+
 
 ## Future Classes — Not in the current UML
 
