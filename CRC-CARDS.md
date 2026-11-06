@@ -1,4 +1,4 @@
-# CODERS — Current Implementation CRC Cards
+# Current Implementation CRC Cards
 
 These CRC cards describe the model and repository classes in the current Kotlin implementation. Each collaborator is listed only once per class, on its own row.
 
