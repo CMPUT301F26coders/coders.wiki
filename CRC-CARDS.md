@@ -3,7 +3,7 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Define the personal information (name, email, phone number), and id.  | Entrant |
+| Define the personal information (name, email, phone number), and id  | Entrant |
 | Support multiple roles (Admin, Entrant, CampOwner) | CampOwner |
 |  | Admin|
 
@@ -12,8 +12,8 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allow the user to delete their account data.  | Profile|
-| Search through firebase to find profiles by name, role type or ID| |
+| Allow the user to delete their account data  | Profile|
+| Search through firebase to find profiles by name, role type or ID | |
 | Add new profiles to or updates profiles on firebase | |
 | Delete profile records from firestore | |
 
