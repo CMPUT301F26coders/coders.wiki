@@ -53,4 +53,4 @@ https://www.figma.com/design/WZBxS6nJd238mpOZyTRlwS/CMPUT-301?node-id=0-1&t=m8GE
 [![CMPUT 301 Storyboard](https://github.com/user-attachments/assets/aec8daf7-d817-431c-a74c-296a4001a600)](https://github.com/user-attachments/assets/aec8daf7-d817-431c-a74c-296a4001a600)
 
 ### UML Diagram
-[![CMPUT 301 UML](https://github.com/user-attachments/assets/83880777-61b3-4747-a073-e247136e9f23)](https://github.com/user-attachments/assets/83880777-61b3-4747-a073-e247136e9f23)
+[![CMPUT 301 UML](https://github.com/user-attachments/assets/71f1f3a8-9ad7-42cf-b78b-bf7e5beddee9)](https://github.com/user-attachments/assets/871f1f3a8-9ad7-42cf-b78b-bf7e5beddee9)
