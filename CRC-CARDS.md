@@ -1,59 +1,80 @@
-### Class: Profile
+### Class: Profile 
+(interface)
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store personal information (name, email, phone number) and notification preferences.  | Entrant |
-| Store profile image given by user into Images | Images |
-| Manage authentication via unique device identification. | CampsiteOwner |
-| Allow the user to delete their account data.  | Administrator |
-| Support multiple roles (Admin, Entrant, CampsiteOwner) |  |
+| Define the personal information (name, email, phone number), and id.  | Entrant |
+| Support multiple roles (Admin, Entrant, CampOwner) | CampOwner |
+|  | Admin|
+
+
+### Class: ProfileRepo
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allow the user to delete their account data.  | Profile|
+| Search through firebase to find profiles by name, role type or ID| |
+| Add new profiles to or updates profiles on firebase | |
+| Delete profile records from firestore | |
+
+
 
 ### Class: Entrant
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Search and filter campsites | Profile |
-| Join and leave waiting lists | Campsite |
-| Scan QR codes | Summary |
-| Accept or decline lottery wins | WaitingList |
-| View, manage, and cancel reservations | Lottery |
-| Receive notifications | Reservation |
-| Able to give campsites ratings | QRCodeManager |
-| Receive messages | Notification |
-|  | Rating |
-|  | MessageManager |
+| Represents a user with the entrant role, including ID and contact info | Profile |
+| Keep track of entrant's bookings | Reservation |
+| Keep track of the waitlists the entrant belongs to | Waitlist |
+| Hold notifications associated with the entrant | Notification |
 
 
-
-### Class: CampsiteOwner
+### Class: CampOwner
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Register, view and update campsite details | Profile |
-| Create and manage lotteries | Campsite |
-| View reservations and waitlists | Lottery |
-| Reject reservations | WaitingList |
-| Send messages | Reservation |
-| Send notifications to waitlisted entrants | Notification |
-| View sent notification history | MessageManager |
-|  | LotteryManager |
+| Represents a user with the campsite owner role, including ID and contact info | Profile |
+| Keep track of campsite owner's lotteries | Lottery |
+| Keep track of the reservations that have the camp owner as the owner | Reservation |
+| Keep track of campsite owner's campsites | Campsite |
+| Hold notifications sent and received by the owner| Notification |
 
-### Class: Administrator
+### Class: Admin
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Browse all users, campsites, and images | Profile |
-| Remove profiles, campsites, owners, or images | Campsite |
-| Review logs of notifications and messages | Images |
+| Represents a user with the admin role, including ID and contact info | Profile |
+| Keep track of admin's lotteries | Lottery |
+| Keep track of the reservations that have the admin as the owner or entrant| Reservation |
+| Keep track of admin's campsites | Campsite |
+| Hold notifications associated with the entrant | Notification |
+
+### Class: Waitlist
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Hold a list of entrants within a waitlist | Entrant |
+|  | Campsite |
+
+### Class: Campsite
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Store name, price, rules, cancellation policy, description, location, maximum occupancy, geolocation, and tags | CampOwner |
+| Store a rating based on entrant ratings | Images |
+| Store image or images uploaded by user into Images | Summary |
+| Store a list of reservations and notifications related to campsite | Reservation |
+|  | Geolocation |
 |  | Notification |
-|  | Message |
-|  | MessageManager |
 
-### Class: QRCode
+### CampsiteRepo
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Represent the unique QR code that links to the required details | Campsite |
+| Search and filter loaded campsites | Campsite |
+| List all loaded campsites or those belonging to a given owner | Campsite |
+| Add, update, and delete campsite records in Firestore | Campsite |
+
 
 ### Class: QRCodeManager
 
@@ -68,26 +89,21 @@
 | --- | --- |
 | Store name, location, maximum occupancy and rating for any campsite | Campsite |
 
-### Class: Campsite
 
-| Responsibilities | Collaborators |
-| --- | --- |
-| Store core data, name, price, rules, cancellation policy, description, location, maximum occupancy and tags | CampsiteOwner |
-| Maintain schedule of already booked and available dates | Geolocation |
-| Calculate a rating based on entrant ratings | Images |
-| Store image or images uploaded by user into Images | Summary |
-|  | QRCode |
-|  | Entrant |
-|  | Rating |
-|  | Reservation |
-
-### Class: Images
+### Class: Image
 
 | Responsibilities | Collaborators |
 | --- | --- |
 | Store URLs and metadata for uploaded photos | Profile |
 | Store the location the photo is used | Campsite |
-|  | Administrator |
+|  | Admin|
+
+### ImageRepo
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Add and delete image records in Firestore | Image |
+| Keep the local image collection synchronized with Firestore | |
 
 ### Class: Geolocation
 
@@ -102,55 +118,36 @@
 | --- | --- |
 | Create and manage campsite lotteries | Campsite |
 | Automatically draw winners after registration closes | Lottery |
-| Update lottery information | CampsiteOwner |
-| | WaitingList |
+| Update lottery information | CampOwner |
+| | WaitList |
 
 ### Class: Reservation
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store reservation details (entrant, campsite, dates, status) | Entrant |
-| Determine available reservation dates for campsite | Campsite |
-| Create and confirm reservations | CampsiteOwner |
-| Allow entrants to cancel reservations | Lottery |
-| Allow campsite owners to reject reservations | Notification |
-| Track active, past, and cancelled reservations | |
-| Generate reservation and cancellation information for CSV downloads | |
-| Record confirmation of campsite rules and policies | |
+| Store reservation details (entrant, campsite, dates, guest count) | ReservationStatus|
+| Store the reservation status | Campsite |
 
 ### Class: Notification
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Send lottery winner and loser notifications | Entrant |
-| Send reservation confirmation notifications | Profile |
-| Send reservation cancellation notifications | CampsiteOwner |
-| Send notifications from campsite owners to entrants | Administrator |
-| Store notification history and logs | Lottery |
-| Check whether entrants have opted out of notifications | LotteryManager |
-| | Reservation |
-| | WaitingList |
+| Store a notification's title, content, date and ID | |
+
+### NotificationRepo
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Save notification records to Firestore | Notification |
+| Keep the local notification collection synchronized with Firestore | |
 
 ### Class: Lottery
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store lottery results, the related campsite(s), the registration and booking periods, and waitlist capacity | LotteryManager |
-| Identify winning and losing entrants | Entrant |
-| Provide winning and losing results to the Notification class | Notification |
-| Allow winners to proceed to campsite reservations | Reservation |
-| Store the number of winners | Campsite |
-| | WaitingList |
+| Store the related campsite(s) | LotteryManager |
+| Store the lottery date | CampOwnerLotteryStatus |
 
-### Class: WaitingList
-
-| Responsibilities | Collaborators |
-| --- | --- |
-| Hold a list of entrants who have shown interest in a particular lottery.  | Entrant |
-| Enforce capacity of the list, refuses to add individuals if at capacity. | Campsite |
-| Add and remove users when they join/leave.  | CampsiteOwner |
-| Provide entrants from its list to be chosen for the lottery draw | LotteryManager |
-| Associated with a particular lottery | Lottery |
 
 ### Class: Message
 | Responsibilities | Collaborators |
@@ -158,18 +155,19 @@
 | Store sender, recipient, timestamp and reservation it relates to | CampsiteOwner |
 | Store message content | Entrant |
 
-### Class: MessageManager
-| Responsibilities | Collaborators |
-| --- | --- |
-| Sends messages between campsite owners and entrants | CampsiteOwner |
-| Store logs of all messages from conversations | Entrant |
-| Retrieve conversation history and all message logs for admin review | Message |
-| | Administrator |
+### Conversation
 
-### Class: Rating
 | Responsibilities | Collaborators |
 | --- | --- |
-| Store reviewer (entrant), campsite the rating was for, and a numerical value representing the rating given | Campsite |
-| | Entrant |
+| Identify the owner and entrant participating in the conversation | CampOwner |
+| Store the conversation ID and message history | Message |
+|  | Entrant |
+
+### ConversationRepo
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Save conversation records to Firestore | Conversation |
+| Keep the local conversation collection synchronized with Firestore | Conversation |
 
 
