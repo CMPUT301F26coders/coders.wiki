@@ -67,7 +67,7 @@
 |  | Geolocation |
 |  | Notification |
 
-### CampsiteRepo
+### Class: CampsiteRepo
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -98,7 +98,7 @@
 | Store the location the photo is used | Campsite |
 |  | Admin|
 
-### ImageRepo
+### Class: ImageRepo
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -134,7 +134,7 @@
 | --- | --- |
 | Store a notification's title, content, date and ID | |
 
-### NotificationRepo
+### Class: NotificationRepo
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -155,7 +155,7 @@
 | Store sender, recipient, timestamp and reservation it relates to | CampsiteOwner |
 | Store message content | Entrant |
 
-### Conversation
+### Class: Conversation
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -163,7 +163,7 @@
 | Store the conversation ID and message history | Message |
 |  | Entrant |
 
-### ConversationRepo
+### Class: ConversationRepo
 
 | Responsibilities | Collaborators |
 | --- | --- |
