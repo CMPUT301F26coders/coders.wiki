@@ -44,6 +44,7 @@
 <img width="393" height="852" alt="iPhone 16 - 60" src="https://github.com/user-attachments/assets/0ecb20c4-ec31-40c2-a5ec-319a839845ff" />
 <img width="393" height="852" alt="iPhone 16 - 61" src="https://github.com/user-attachments/assets/f9dc161e-e610-461e-a15f-dfe68a77646a" />
 <img width="393" height="852" alt="iPhone 16 - 62" src="https://github.com/user-attachments/assets/db8409b7-eeb2-4459-a309-1b95b33a6876" />
+<img width="335" height="596" alt="iPhone 16 - 63" src="https://github.com/user-attachments/assets/2bfb0684-4636-4adc-8f34-504b5d93ea3d" />
 
 
 ### Storyboard
