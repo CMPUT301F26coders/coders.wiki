@@ -1,8 +1,6 @@
 # Current Implementation CRC Cards
 
-These CRC cards describe the model, repository, and supporting service classes in the Kotlin implementation. Each collaborator is listed only once per class, on its own row. Closely related extension functions are attributed to their receiver classes and identified explicitly. Enumerations are listed as collaborators where relevant, rather than given individual cards. Standalone utility functions, constant-only objects, and UI classes are excluded.
-
-## Model, Repository, and Supporting Classes
+Enum classes are listed as collaborators where relevant, they don't have individual cards
 
 ### Class: Profile
 *(data class)*
@@ -183,7 +181,6 @@ These CRC cards describe the model, repository, and supporting service classes i
 | Expose changes to the saved profile ID through a Flow |  |
 
 ### Class: UserSession
-*(singleton)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -293,7 +290,6 @@ These CRC cards describe the model, repository, and supporting service classes i
 | Provide real-time campsite listing image updates |  |
 
 ### Class: LotteryClock
-*(singleton)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -322,7 +318,6 @@ These CRC cards describe the model, repository, and supporting service classes i
 | Indicate whether a saved account exists when access is rejected |  |
 
 ### Class: CampsiteTagResult
-*(sealed interface)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
