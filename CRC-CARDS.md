@@ -45,7 +45,7 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Store the campsite owner’s profile and ID | Image |
 | Store associated images, waitlists, reservations, and notifications | Waitlist |
 | Store the average rating, total rating score, and rating count | Reservation |
-| Expose campsite rules and policies stored within the description through an extension function | Notification |
+| Expose campsite rules and policies stored within the description | Notification |
 
 ### Class: CampsiteRepo
 
@@ -87,7 +87,7 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Store check-in and checkout dates |  |
 | Store campsite rules acknowledgement and its timestamp |  |
 | Calculate occupied nights through an extension function |  |
-| Validate confirmation eligibility and construct a confirmed reservation through extension functions |  |
+| Validate confirmation eligibility and construct a confirmed reservation |  |
 
 ### Class: Notification
 
@@ -119,8 +119,8 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Store selected winner IDs and whether the draw is complete | Reservation |
 | Store invited and participating owner IDs and whether other owners may participate | ReservationStatus |
 | Determine registration and booking availability through extension functions | CampsiteDateStatus |
-| Validate waitlist joining and leaving and determine entrant waitlist status through extension functions |  |
-| Calculate campsite date availability and validate winner booking selections through extension functions |  |
+| Validate waitlist joining and leaving and determine entrant waitlist status |  |
+| Calculate campsite date availability and validate winner booking selections |  |
 | Construct pending winner reservations through an extension function |  |
 
 ### Class: Message
@@ -148,7 +148,7 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Add, update, and delete conversations in Firestore | Conversation |
 | Append messages to existing conversations | Message |
 | Retrieve individual conversations or all conversations | Reservation |
-| Provide real-time updates for individual conversations, user conversations, and all conversations for administrative review | ReservationStatus |
+| Provide real-time updates for all conversation screens| ReservationStatus |
 | Maintain participant and campsite relationship IDs |  |
 | Create conversations for distinct nonblank entrant IDs in eligible active or past reservations |  |
 | Prevent duplicate conversation creation and preserve existing messages using stable IDs and Firestore transactions |  |
@@ -283,7 +283,7 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | --- | --- |
 | Retrieve and synchronize with a network-based time sample |  |
 | Track elapsed time using the Android monotonic clock |  |
-| Provide estimated synchronized time in the configured lottery time zone independently of the adjustable device wall clock |  |
+| Provide estimated synchronized time in the configured lottery time zone |  |
 | Indicate when synchronized time is unavailable |  |
 
 ### Class: DateSelection
@@ -293,10 +293,9 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Store selected check-in and checkout dates |  |
 | Calculate the number of selected nights |  |
 | Determine whether a date is covered by the selection |  |
-| Update the selected date range in response to calendar taps and selectable nights through an extension function |  |
+| Update the selected date range in response to calendar taps and selectable nights through |  |
 
 ### Class: CampsiteRegistrationAccess
-*(sealed interface)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
