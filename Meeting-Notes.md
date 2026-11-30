@@ -4,6 +4,7 @@
 
 
 **Tuesday, November 17th:**
+
 Starting work on part 4, everyone works on a different "system" that relates to some of the unfinished user stories
 
 - Keep meeting notes from now on
@@ -19,4 +20,5 @@ Uploading images - Kulgagan
 Geolocation support - TianLe
 
 **Tuesday, November 24th:**
+
 Planned to get all stories done by Thursday to test functionality and practice demo
