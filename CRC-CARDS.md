@@ -3,7 +3,6 @@
 Enum classes are listed as collaborators where relevant, they don't have individual cards
 
 ### Class: Profile
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -31,7 +30,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Release the local cache listener when closed |  |
 
 ### Class: Waitlist
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -40,7 +38,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Store the waitlist, lottery, campsite, and entrant IDs |  |
 
 ### Class: Campsite
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -64,7 +61,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Release the local cache listener when closed |  |
 
 ### Class: Image
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -82,7 +78,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Release the local cache listener when closed |  |
 
 ### Class: Reservation
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -95,7 +90,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Validate confirmation eligibility and construct a confirmed reservation through extension functions |  |
 
 ### Class: Notification
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -115,7 +109,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Release the local cache listener when closed |  |
 
 ### Class: Lottery
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -131,7 +124,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Construct pending winner reservations through an extension function |  |
 
 ### Class: Message
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -141,7 +133,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Reconstruct the sender profile from stored sender information |  |
 
 ### Class: Conversation
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -192,7 +183,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Reset session information when clearing the session |  |
 
 ### Class: MessageSummary
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -231,7 +221,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Maintain lottery relationship IDs |  |
 
 ### Class: ReservationRating
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -251,7 +240,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Atomically update campsite rating totals, counts, and averages when ratings are submitted or deleted |  |
 
 ### Class: ReservationReview
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -299,7 +287,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 | Indicate when synchronized time is unavailable |  |
 
 ### Class: DateSelection
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -328,7 +315,6 @@ Enum classes are listed as collaborators where relevant, they don't have individ
 ## Administrative Deletion Classes
 
 ### Class: Deletion
-*(data class)*
 
 | Responsibilities | Collaborators |
 | --- | --- |
